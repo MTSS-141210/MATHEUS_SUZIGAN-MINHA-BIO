@@ -1,0 +1,11 @@
+.cor-titulo {
+    color: rgb(204, 43, 43);
+    text-align: center;
+}
+.cor-texto {
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+.cor-de-fundo {
+    background-color: rgb(255, 255, 255);
+}
