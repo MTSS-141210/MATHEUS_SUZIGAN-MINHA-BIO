@@ -3,9 +3,9 @@
     text-align: center;
 }
 .cor-texto {
-    color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
     text-align: center;
 }
 .cor-de-fundo {
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(103, 103, 103);
 }
